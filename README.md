@@ -34,3 +34,29 @@ SmartCart is a Java-based desktop application designed to simplify online shoppi
 ## Developed By
 - Maryam Shaikh (25BSCS140)
 - Aisha KK (25BSCS119)
+
+## Application Screenshots
+
+### 1. Login Screen
+![Login](Login.png)
+
+### 2. Admin Dashboard
+![Admin Dashboard](Admin%20Dashboard.png)
+
+### 3. User Home
+![User Home](User%20Home.png)
+
+### 4. Shop Products
+![Shop Products](Shop%20Products.png)
+
+### 5. Recommendations
+![Recommendations](Recommendations.png)
+
+### 6. Shopping Cart
+![Shopping Cart](Shopping%20Cart.png)
+
+### 7. Orders
+![Orders](Orders.png)
+
+### 8. Contact Us
+![Contact Us](Contact%20Us.png)
